@@ -1,0 +1,41 @@
+Scenario,Seed,Failure Type,Affected Component,Algorithm,total_services,connected_services,disconnected_services,critical_services,flow_success_rate,critical_availability,average_latency,requested_bandwidth,allocated_bandwidth,bandwidth_satisfaction,active_links,failed_links,average_utilization,maximum_utilization
+1,42,Link Failure,Banking - R5,Baseline,6,5,1,2,83.33,100.0,24.4,115,100.0,86.96,19,1,30.7,75.0
+1,42,Link Failure,Banking - R5,Intelligent,6,5,1,2,83.33,100.0,24.4,115,100.0,86.96,19,1,30.7,75.0
+2,42,Bandwidth Reduction,ISP - R2 (44%),Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,36.04,98.21
+2,42,Bandwidth Reduction,ISP - R2 (44%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,36.04,98.21
+3,42,Node Failure,R6,Baseline,6,3,3,2,50.0,100.0,21.0,115,60.0,52.17,13,7,25.13,66.67
+3,42,Node Failure,R6,Intelligent,6,3,3,2,50.0,100.0,21.0,115,60.0,52.17,13,7,25.13,66.67
+4,42,Link Failure,R4 - R6,Baseline,6,5,1,2,83.33,100.0,26.2,115,85.0,73.91,19,1,26.62,85.0
+4,42,Link Failure,R4 - R6,Intelligent,6,6,0,2,100.0,100.0,29.33,115,115.0,100.0,19,1,39.32,100.0
+5,42,Link Failure,R5 - R6,Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,19,1,35.66,75.0
+5,42,Link Failure,R5 - R6,Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,19,1,35.66,75.0
+6,42,Congestion,Browsing - R6 (31%),Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,34.62,75.0
+6,42,Congestion,Browsing - R6 (31%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,34.62,75.0
+7,42,Link Failure,ISP - R1,Baseline,6,5,1,2,83.33,100.0,29.4,115,85.0,73.91,19,1,28.06,85.71
+7,42,Link Failure,ISP - R1,Intelligent,6,6,0,2,100.0,100.0,29.17,115,100.0,86.96,19,1,32.8,100.0
+8,42,Node Failure,R5,Baseline,6,4,2,2,66.67,50.0,28.75,115,80.0,69.57,14,6,37.26,100.0
+8,42,Node Failure,R5,Intelligent,6,4,2,2,66.67,50.0,28.75,115,80.0,69.57,14,6,37.26,100.0
+9,42,Multiple Link Failures,"Banking - R5, R4 - R6",Baseline,6,4,2,2,66.67,100.0,27.0,115,70.0,60.87,18,2,22.87,70.0
+9,42,Multiple Link Failures,"Banking - R5, R4 - R6",Intelligent,6,5,1,2,83.33,100.0,28.6,115,100.0,86.96,18,2,35.28,100.0
+10,42,Node Failure,R6,Baseline,6,3,3,2,50.0,100.0,21.0,115,60.0,52.17,13,7,25.13,66.67
+10,42,Node Failure,R6,Intelligent,6,3,3,2,50.0,100.0,21.0,115,60.0,52.17,13,7,25.13,66.67
+11,42,Multiple Link Failures,"R3 - R4, ISP - R2",Baseline,6,6,0,2,100.0,100.0,26.17,115,115.0,100.0,18,2,38.4,95.83
+11,42,Multiple Link Failures,"R3 - R4, ISP - R2",Intelligent,6,6,0,2,100.0,100.0,26.17,115,115.0,100.0,18,2,38.4,95.83
+12,42,Congestion,R5 - R6 (47%),Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,33.88,75.0
+12,42,Congestion,R5 - R6 (47%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,33.88,75.0
+13,42,Link Failure,Hospital - R6,Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,19,1,35.66,75.0
+13,42,Link Failure,Hospital - R6,Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,19,1,35.66,75.0
+14,42,Congestion,R1 - R4 (47%),Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,33.88,75.0
+14,42,Congestion,R1 - R4 (47%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,33.88,75.0
+15,42,Node Failure,R2,Baseline,6,6,0,2,100.0,100.0,26.17,115,115.0,100.0,16,4,43.2,95.83
+15,42,Node Failure,R2,Intelligent,6,6,0,2,100.0,100.0,26.17,115,115.0,100.0,16,4,43.2,95.83
+16,42,Bandwidth Reduction,Government - R6 (35%),Baseline,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,35.22,76.92
+16,42,Bandwidth Reduction,Government - R6 (35%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,115.0,100.0,20,0,35.22,76.92
+17,42,Congestion,Government - R6 (52%),Baseline,6,5,1,2,83.33,100.0,23.8,115,100.0,86.96,20,0,28.75,75.0
+17,42,Congestion,Government - R6 (52%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,114.4,99.48,20,0,36.27,100.0
+18,42,Bandwidth Reduction,R6 - Streaming (46%),Baseline,6,5,1,2,83.33,100.0,23.4,115,85.0,73.91,20,0,24.87,66.67
+18,42,Bandwidth Reduction,R6 - Streaming (46%),Intelligent,6,6,0,2,100.0,100.0,24.17,115,106.6,92.7,20,0,33.66,100.0
+19,42,Link Failure,R3 - R5,Baseline,6,4,2,2,66.67,100.0,32.0,115,75.0,65.22,19,1,25.66,100.0
+19,42,Link Failure,R3 - R5,Intelligent,6,6,0,2,100.0,100.0,32.0,115,115.0,100.0,19,1,39.25,100.0
+20,42,Multiple Link Failures,"Government - R6, R2 - R4",Baseline,6,5,1,2,83.33,100.0,25.4,115,100.0,86.96,18,2,32.5,83.33
+20,42,Multiple Link Failures,"Government - R6, R2 - R4",Intelligent,6,5,1,2,83.33,100.0,25.4,115,100.0,86.96,18,2,32.5,83.33
